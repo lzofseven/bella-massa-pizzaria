@@ -16,4 +16,8 @@ if grep -F 'id="promo-terca"' "$f" >/dev/null && grep -F 'Pizza grande por R$ 39
   echo "OK: promoção de terça por R\$ 39,90 presente"
 else echo "ERRO: promoção de terça por R\$ 39,90 não encontrada"; erros=1; fi
 
+if grep -F '<li data-d="0"><span>Domingo</span><span>18h – 23h</span></li>' "$f" >/dev/null && grep -F '0:[18,23]' "$f" >/dev/null && grep -F -- '- Domingo: 18h – 23h' CLAUDE.md >/dev/null; then
+  echo "OK: domingo 18h–23h (site, selo e CLAUDE.md)"
+else echo "ERRO: domingo 18h–23h não confere"; erros=1; fi
+
 exit $erros

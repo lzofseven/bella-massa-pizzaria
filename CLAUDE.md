@@ -12,7 +12,7 @@
 - Segunda: fechado
 - Terça a Quinta: 18h – 23h
 - Sexta e Sábado: 18h – 00h
-- Domingo: 17h – 23h
+- Domingo: 18h – 23h
 
 ## WhatsApp
 - Número: 5511999999999 (link: https://wa.me/5511999999999)
