@@ -20,4 +20,8 @@ if grep -F '<li data-d="0"><span>Domingo</span><span>18h – 23h</span></li>' "$
   echo "OK: domingo 18h–23h (site, selo e CLAUDE.md)"
 else echo "ERRO: domingo 18h–23h não confere"; erros=1; fi
 
+if grep -F 'id="frete-gratis"' "$f" | grep -F 'Entrega grátis em pedidos acima de R$ 80' >/dev/null && grep -F 'Entrega grátis em pedidos acima de R$ 80' CLAUDE.md >/dev/null && grep -F 'todo orçamento daqui pra frente' CLAUDE.md >/dev/null; then
+  echo "OK: entrega grátis acima de R\$ 80 (site e CLAUDE.md, inclusive orçamentos)"
+else echo "ERRO: regra de entrega grátis não confere"; erros=1; fi
+
 exit $erros

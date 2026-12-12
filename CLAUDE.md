@@ -14,6 +14,10 @@
 - Sexta e Sábado: 18h – 00h
 - Domingo: 18h – 23h
 
+## Entrega
+- Entrega grátis em pedidos acima de R$ 80 (regra válida desde 2026-12-12).
+- Vale também para todo orçamento daqui pra frente: ao montar um orçamento, informe que a entrega é grátis se o total for acima de R$ 80.
+
 ## WhatsApp
 - Número: 5511999999999 (link: https://wa.me/5511999999999)
 - O botão "Fazer pedido" abre o WhatsApp com mensagem de pedido pronta.
