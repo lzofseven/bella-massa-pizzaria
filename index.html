@@ -35,6 +35,14 @@
   }
   main{max-width:720px; margin:0 auto; padding:0 16px}
   h2{font-family:Georgia,serif; font-size:1.5rem; margin:30px 0 14px; color:var(--red-dark)}
+  .promo{
+    margin:-28px 0 0; position:relative; z-index:1; text-align:center;
+    background:var(--gold); color:var(--ink); border-radius:18px; padding:16px 18px;
+    border:2px dashed var(--red-dark); box-shadow:0 6px 18px rgba(80,30,10,.2);
+  }
+  .promo b{display:block; font-size:.78rem; letter-spacing:.8px; text-transform:uppercase}
+  .promo strong{display:block; font-family:Georgia,serif; font-size:1.7rem; color:var(--red-dark); margin:4px 0}
+  .promo span{font-size:.9rem}
   .menu{display:grid; gap:14px}
   .pizza{
     background:var(--card); border-radius:18px; padding:16px;
@@ -88,6 +96,11 @@
 </header>
 
 <main>
+  <section class="promo" id="promo-terca">
+    <b>🔥 Promoção de terça</b>
+    <strong>Pizza grande por R$ 39,90</strong>
+    <span>Qualquer sabor. Válida só às terças!</span>
+  </section>
   <h2>Nosso cardápio</h2>
   <section class="menu">
     <article class="pizza">

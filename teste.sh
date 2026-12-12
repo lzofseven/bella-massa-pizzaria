@@ -12,4 +12,8 @@ if grep -E 'id="order"[^>]*href="https://wa\.me/5511999999999(\?|")' "$f" >/dev/
   echo "OK: botão Fazer pedido aponta para wa.me/5511999999999"
 else echo "ERRO: botão não aponta para wa.me/5511999999999"; erros=1; fi
 
+if grep -F 'id="promo-terca"' "$f" >/dev/null && grep -F 'Pizza grande por R$ 39,90' "$f" >/dev/null && grep -F 'Válida só às terças' "$f" >/dev/null; then
+  echo "OK: promoção de terça por R\$ 39,90 presente"
+else echo "ERRO: promoção de terça por R\$ 39,90 não encontrada"; erros=1; fi
+
 exit $erros
